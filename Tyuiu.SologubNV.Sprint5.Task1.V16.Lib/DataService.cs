@@ -16,7 +16,7 @@ namespace Tyuiu.SologubNV.Sprint5.Task1.V16.Lib
             {
                 if (x == 0) { y = 0; }
                 else {
-                    y = Math.Round(Math.Sin(x) + (2 * x) / 3 - Math.Cos(x) * 4 * x, 2);
+                    y = Math.Round(Math.Sin(x) + (2.0 * x) / 3.0 - Math.Cos(x) * 4 * x, 2);
                 }
                 sy = Convert.ToString(y);
                 if (x!=stopValue) { File.AppendAllText(path, sy + Environment.NewLine); }

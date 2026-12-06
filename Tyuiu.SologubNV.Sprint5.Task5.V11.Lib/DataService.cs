@@ -15,7 +15,7 @@ namespace Tyuiu.SologubNV.Sprint5.Task5.V11.Lib
             foreach (string s in st)
             {
                 string normalized = s.Replace(',', '.');
-                if (double.TryParse(normalized, NumberStyles.Any, CultureInfo.InvariantCulture, out double s1))
+                if (int.TryParse(s, out int s1))
                 {
                     if (s1 % 2 != 0)
                     {

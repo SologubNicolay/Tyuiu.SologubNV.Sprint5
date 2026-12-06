@@ -1,0 +1,18 @@
+﻿using Tyuiu.SologubNV.Sprint5.Task2.V2.Lib;
+using System.IO;
+namespace Tyuiu.SologubNV.Sprint5.Task2.V2.Test
+{
+    [TestClass]
+    public sealed class DataServiceTest
+    {
+        [TestMethod]
+        public void TestMethod1()
+        {
+            string path = @"C:\Users\Yumi\source\repos\Tyuiu.SologubNV.Sprint5\Tyuiu.SologubNV.Sprint5.Task2.V2\bin\Debug\OutPutFileTask2.txt";
+            FileInfo fileinfo = new FileInfo(path);
+            bool fileExists = fileinfo.Exists;
+            bool wait = true;
+            Assert.AreEqual(wait, fileExists);
+        }
+    }
+}
